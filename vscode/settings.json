@@ -1,0 +1,230 @@
+{
+    "editor.semanticTokenColorCustomizations": {
+        "enabled": true,
+        "rules": {
+            "comment": {
+                "fontStyle": "italic"
+            },
+            "*.documentation": {
+                "fontStyle": "underline"
+            },
+            "builtinType": {
+                "fontStyle": "strikethrough"
+            },
+            "typeParameter": {
+                "fontStyle": "underline strikethrough"
+            },
+            "keyword": {
+                "fontStyle": "bold"
+            },
+            "decorator": {
+                "fontStyle": "bold"
+            },
+            "function": {
+                "fontStyle": ""
+            },
+            "method": {
+                "fontStyle": ""
+            },
+            "parameter": {
+                "fontStyle": ""
+            },
+            "variable": {
+                "fontStyle": ""
+            },
+            "property": {
+                "fontStyle": ""
+            },
+            "*.declaration": {
+                "fontStyle": ""
+            }
+        }
+    },
+    "editor.tokenColorCustomizations": {
+        "textMateRules": [
+            {
+                "name": "Reset all theme default fontStyles (Monokai/Dark+) so carriers are 100% controlled below",
+                "scope": [
+                    "variable",
+                    "variable.parameter",
+                    "variable.language",
+                    "variable.other",
+                    "entity.name.type",
+                    "entity.name.class",
+                    "entity.name.namespace",
+                    "entity.name.scope-resolution",
+                    "entity.other.inherited-class",
+                    "entity.other.attribute-name",
+                    "entity.name.function",
+                    "support.type",
+                    "support.class",
+                    "support.function",
+                    "support.constant",
+                    "storage",
+                    "storage.type",
+                    "markup.italic",
+                    "markup.quote",
+                    "markup.underline",
+                    "markup.strikethrough",
+                    "emphasis"
+                ],
+                "settings": {
+                    "fontStyle": ""
+                }
+            },
+            {
+                "name": "Comments -> .mtki (Monaspace Radon Var | wght 200, wdth 104, slnt 0)",
+                "scope": [
+                    "comment",
+                    "punctuation.definition.comment"
+                ],
+                "settings": {
+                    "fontStyle": "italic"
+                }
+            },
+            {
+                "name": "Docstrings & JSDoc Prose -> .mtku (Monaspace Xenon Var | wght 350, wdth 102, slnt 0)",
+                "scope": [
+                    "string.quoted.docstring",
+                    "string.quoted.docstring punctuation.definition.string",
+                    "comment.block.documentation",
+                    "comment.block.documentation punctuation.definition.comment"
+                ],
+                "settings": {
+                    "fontStyle": "underline"
+                }
+            },
+            {
+                "name": "Embedded code inside JSDoc/Docstrings -> Reset to baseCode (Monaspace Neon Var)",
+                "scope": [
+                    "comment.block.documentation markup.inline.raw",
+                    "comment.block.documentation raw",
+                    "source.embedded"
+                ],
+                "settings": {
+                    "fontStyle": ""
+                }
+            },
+            {
+                "name": "Type Hints Only -> .mtks (Monaspace Krypton Var | wght 200, wdth 100, slnt -8)",
+                "scope": [
+                    "meta.type.annotation entity.name.type.ts",
+                    "meta.type.annotation entity.name.type.tsx",
+                    "meta.type.annotation support.type",
+                    "meta.return.type entity.name.type.ts",
+                    "meta.return.type entity.name.type.tsx",
+                    "meta.return.type support.type",
+                    "meta.type.declaration entity.name.type.ts",
+                    "meta.type.declaration entity.name.type.tsx",
+                    "meta.type.declaration support.type",
+                    "meta.type.parameters entity.name.type.ts",
+                    "meta.type.parameters entity.name.type.tsx",
+                    "meta.type.parameters support.type",
+                    "support.type.primitive",
+                    "support.type.builtin",
+                    "support.type.python",
+                    "storage.type.primitive",
+                    "storage.type.built-in",
+                    "comment.typehint.type.notation.python",
+                    "entity.name.type.instance.jsdoc"
+                ],
+                "settings": {
+                    "fontStyle": "strikethrough"
+                }
+            },
+            {
+                "name": "Keep Class/Type/Method Declarations & Runtime Calls (including def list) in baseCode (Monaspace Neon Var)",
+                "scope": [
+                    "entity.name.type.class",
+                    "entity.name.type.interface",
+                    "entity.name.type.alias",
+                    "entity.name.type.enum",
+                    "entity.name.type.module",
+                    "meta.class.inheritance",
+                    "meta.function-call.python support.type.python",
+                    "meta.function.python support.type.python"
+                ],
+                "settings": {
+                    "fontStyle": ""
+                }
+            },
+            {
+                "name": "Re-enable Type Hints inside Python Function Parameters & Subscripted Return Types",
+                "scope": [
+                    "meta.function.parameters.python support.type.python",
+                    "meta.item-access.python support.type.python",
+                    "meta.indexed-name.python support.type.python"
+                ],
+                "settings": {
+                    "fontStyle": "strikethrough"
+                }
+            },
+            {
+                "name": "Keywords & Decorators (including @property) -> .mtkb (Monaspace Neon Var | wght 450, wdth 100, slnt 0)",
+                "scope": [
+                    "keyword.control",
+                    "keyword.other",
+                    "storage.type",
+                    "storage.modifier",
+                    "entity.name.function.decorator",
+                    "meta.decorator",
+                    "punctuation.decorator",
+                    "meta.function.decorator.python support.type.python",
+                    "storage.type.class.jsdoc",
+                    "constant.language"
+                ],
+                "settings": {
+                    "fontStyle": "bold"
+                }
+            },
+            {
+                "name": "Generics / Type Parameters -> .mtku.mtks (Monaspace Neon Var | wght 350, wdth 105, slnt 0)",
+                "scope": [
+                    "meta.type.parameters.ts entity.name.type.ts",
+                    "meta.indexer.mappedtype.declaration.ts entity.name.type.ts"
+                ],
+                "settings": {
+                    "fontStyle": "underline strikethrough"
+                }
+            }
+        ]
+    },
+    "vscode_custom_css.imports": [
+        "file:///Users/kornblum/projects/dotfiles/vscode/ide-styles.css",
+        "file:///Users/kornblum/projects/dotfiles/vscode/ide-webview-fonts.js"
+    ],
+    "editor.fontFamily": "'Monaspace Neon Var', monospace",
+    "editor.fontSize": 13,
+    "editor.fontVariations": "'wght' 350, 'wdth' 100, 'slnt' 0",
+    "editor.fontLigatures": "'calt', 'ss01', 'ss02', 'ss03', 'ss07', 'liga'",
+    "editor.disableMonospaceOptimizations": true,
+    "editor.inlineSuggest.fontFamily": "'Monaspace Krypton Var', monospace",
+    "editor.inlayHints.fontFamily": "'Monaspace Krypton Var', monospace",
+    "editor.codeLensFontFamily": "'Monaspace Krypton Var', monospace",
+    "terminal.integrated.fontFamily": "'Monaspace Argon NF', Monaco, 'Courier New', monospace",
+    "terminal.integrated.fontSize": 13,
+    // everything else
+    "chat.agent.enabled": false,
+    "chat.byokUtilityModelDefault": "none",
+    "chat.extensionTools.enabled": false,
+    "chat.tips.enabled": false,
+    "chat.tools.autoExpandFailures": false,
+    "chat.tools.confirmationCarousel.enabled": false,
+    "chat.viewSessions.enabled": false,
+    "editor.formatOnSave": true,
+    "emmet.includeLanguages": {
+        "django-html": "html"
+    },
+    "files.associations": {
+        "*.html": "django-html"
+    },
+    "files.autoSave": "onFocusChange",
+    "http.systemCertificates": false,
+    "workbench.sideBar.location": "right",
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
+    "explorer.confirmDragAndDrop": false,
+    "explorer.confirmDelete": false,
+    "workbench.iconTheme": "material-icon-theme",
+    "antigravity.enableInlineDiff": false,
+    "workbench.colorTheme": "Visual Studio Dark"
+}
